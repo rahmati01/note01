@@ -11,7 +11,7 @@
 }
 
 .container {
-  width: 80%;
+  width: 60%;
   background-color: rgba(128, 128, 128, 0.342);
   margin: 40px auto;
   padding: 20px 0;
@@ -30,6 +30,7 @@ form input {
   height: 30px;
   border-radius: 5x;
   padding: 5px;
+  text-align: right;
 }
 
 form button {
@@ -61,4 +62,8 @@ ul li {
   align-items: center;
   border-radius: 4px;
   font-size: x-large;
+}
+
+ul li i {
+  cursor: pointer;
 }
